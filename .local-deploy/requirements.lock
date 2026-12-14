@@ -1,7 +1,7 @@
 annotated-doc==0.0.5
 certifi==2026.10.19
 charset-normalizer==3.5.2
--e file:///Users/zhangjiawen/work/market/kol-insight-watch/SentimentFlow/czsc
+-e file:///Users/zhangjiawen/work/market/czsc
 dill==0.4.1
 et-xmlfile==2.0.0
 formulaic==1.2.2
